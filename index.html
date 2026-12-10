@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LíquidoPT — Política de Privacidade e Termos de Uso</title>
+  <style>
+    :root {
+      --bg: #090D16;
+      --card: #0F172A;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent: #4ADE80;
+      --info: #38BDF8;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: #F59E0B;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F1F5F9;
+        --card: #FFFFFF;
+        --border: rgba(15, 23, 42, 0.12);
+        --text: #0F172A;
+        --muted: #475569;
+        --accent: #059669;
+        --info: #0284C7;
+        --warn-bg: rgba(245, 158, 11, 0.10);
+        --warn-border: #D97706;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .brand span { color: var(--accent); }
+    .lang-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 11px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .disclaimer-box {
+      background: var(--warn-bg);
+      border: 1.5px solid var(--warn-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 6px; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 12px;
+      color: var(--info);
+    }
+    p, li { font-size: 0.94rem; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--info); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: var(--muted); font-size: 0.83rem; margin-bottom: 20px; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Líquido<span>PT</span></div>
+      <div class="lang-bar">
+        <button class="lang-btn active" onclick="setLang('pt-PT')">🇵🇹 PT-PT</button>
+        <button class="lang-btn" onclick="setLang('pt-BR')">🇧🇷 PT-BR</button>
+        <button class="lang-btn" onclick="setLang('en')">🇬🇧 EN</button>
+        <button class="lang-btn" onclick="setLang('zh')">🇨🇳 中文</button>
+      </div>
+    </header>
+
+    <!-- ==================== PORTUGUÊS (PORTUGAL) ==================== -->
+    <main id="lang-pt-PT" class="lang-section active">
+      <h1>Política de Privacidade e Termos de Uso</h1>
+      <div class="meta">Última atualização: Dezembro de 2026</div>
+
+      <div class="disclaimer-box">
+        <strong>⚠️ ISENÇÃO DE RESPONSABILIDADE FISCAL E NÃO AFILIAÇÃO GOVERNAMENTAL</strong>
+        <p style="margin:8px 0 0;">
+          A aplicação <strong>LíquidoPT</strong> é uma ferramenta privada e independente de <strong>simulação matemática meramente informativa</strong>. Os valores apresentados constituem estimativas gerais, não consideram todas as particularidades ou deduções individuais de cada contribuinte e <strong>não garantem qualquer resultado fiscal, liquidação ou reembolso</strong>. Esta aplicação não substitui, em nenhuma circunstância, o aconselhamento profissional de um <strong>Contabilista Certificado (OCC)</strong>. O LíquidoPT não possui qualquer afiliação, parceria ou representação oficial junto da Autoridade Tributária e Aduaneira (AT), da Segurança Social ou do Governo de Portugal (fontes legislativas públicas consultáveis em <a href="https://diariodarepublica.pt" target="_blank" rel="noopener">diariodarepublica.pt</a>, <a href="https://www.portaldasfinancas.gov.pt" target="_blank" rel="noopener">portaldasfinancas.gov.pt</a> e <a href="https://www.seg-social.pt" target="_blank" rel="noopener">seg-social.pt</a>).
+        </p>
+      </div>
+
+      <section id="privacy" class="card">
+        <h2>1. Política de Privacidade e Proteção de Dados (RGPD)</h2>
+        <p>O LíquidoPT foi desenhado segundo o princípio de <strong>Privacidade desde a Conceção (Zero Recolha de Dados Pessoais)</strong>:</p>
+        <ul>
+          <li><strong>Processamento 100% Local (Offline-First):</strong> Todos os salários, rendimentos, despesas, estado civil e simulações inseridos na aplicação são processados exclusivamente na memória local do seu dispositivo móvel. Nenhum valor financeiro ou dado fiscal é enviado, recolhido, armazenado ou analisado em servidores externos.</li>
+          <li><strong>Sem Registo ou Conta:</strong> A aplicação não solicita nome, endereço de e-mail, número de telefone, NIF, localização GPS nem criação de conta.</li>
+          <li><strong>Sem Rastreamento nem Publicidade:</strong> Não utilizamos cookies de rastreamento, redes de anúncios nem ferramentas de perfilagem comportamental, e nunca vendemos ou partilhamos dados com terceiros.</li>
+          <li><strong>Pagamentos e Validação PRO:</strong> As transações da versão PRO são processadas diretamente pela <strong>Apple (App Store)</strong> ou pela <strong>Google (Google Play)</strong>. Para validar tecnicamente o acesso PRO sem exigir login, utilizamos o serviço <em>RevenueCat</em>, que recebe apenas o recibo criptografado da loja associado a um identificador técnico anónimo gerado aleatoriamente, sem acesso à sua identidade, cartão bancário ou simulações fiscais.</li>
+          <li><strong>Atualização de Tabelas Fiscais:</strong> A aplicação pode descarregar periodicamente um ficheiro estático público (JSON) alojado no GitHub Pages contendo escalões e taxas gerais do Orçamento do Estado, sem transmitir dados do utilizador.</li>
+          <li><strong>Eliminação de Dados:</strong> Como apenas as suas preferências visuais (idioma e tema claro/escuro) ficam guardadas localmente no telemóvel, basta desinstalar a aplicação para apagar instantaneamente todos os registos locais.</li>
+        </ul>
+      </section>
+
+      <section id="terms" class="card">
+        <h2>2. Termos de Uso e Limitação de Responsabilidade</h2>
+        <ul>
+          <li><strong>Uso por Conta e Risco do Utilizador:</strong> Ao utilizar o LíquidoPT, o utilizador reconhece que a legislação fiscal sofre alterações e interpretações administrativas frequentes. O programador não se responsabiliza por quaisquer perdas financeiras, coimas, juros, diferenças de retenção ou decisões contratuais/fiscais tomadas com base nas simulações da aplicação.</li>
+          <li><strong>Passe Anual (Assinatura Renovável):</strong> Quando subscrito, o Passe Anual é faturado na conta Apple ID ou Google Play do utilizador e renova-se automaticamente, salvo se cancelado nas definições da respetiva loja pelo menos 24 horas antes do fim do período em curso.</li>
+          <li><strong>Plano Vitalício / Compra Única (Definição e Alcance):</strong> A opção comercialmente designada como <em>"Acesso Vitalício"</em> ou <em>"Compra Única"</em> confere o desbloqueio das funcionalidades PRO através de um pagamento único (sem renovações periódicas) <strong>durante o período de vida útil comercial da aplicação, isto é, enquanto a aplicação LíquidoPT se mantiver ativa, suportada e publicada pelo programador na respetiva loja oficial (App Store ou Google Play)</strong>. Esta licença incide sobre a aplicação "tal como está" (<em>as-is</em>) e não constitui uma obrigação perpétua ou vitalícia pessoal de manutenção, alojamento ou atualização legislativa para futuros Orçamentos do Estado, reservando-se o programador o direito de modificar ou descontinuar a aplicação no futuro, respeitando os direitos legais mínimos aplicáveis aos bens digitais.</li>
+          <li><strong>Reembolsos e Restauro:</strong> Todos os pagamentos e eventuais pedidos de reembolso são geridos exclusivamente pela Apple ou pela Google segundo as políticas de cada loja. As compras válidas podem ser recuperadas no mesmo sistema operativo através do botão <em>"Restaurar Compras"</em>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Contacto</h2>
+        <p>Para dúvidas sobre esta Política de Privacidade ou suporte técnico relativo ao acesso PRO, contacte: <a href="mailto:suporte.liquidopt@gmail.com"><strong>suporte.liquidopt@gmail.com</strong></a></p>
+      </section>
+    </main>
+
+    <!-- ==================== PORTUGUÊS (BRASIL) ==================== -->
+    <main id="lang-pt-BR" class="lang-section">
+      <h1>Política de Privacidade e Termos de Uso</h1>
+      <div class="meta">Última atualização: Dezembro de 2026</div>
+
+      <div class="disclaimer-box">
+        <strong>⚠️ ISENÇÃO DE RESPONSABILIDADE FISCAL E NÃO AFILIAÇÃO GOVERNAMENTAL</strong>
+        <p style="margin:8px 0 0;">
+          O aplicativo <strong>LíquidoPT</strong> é uma ferramenta privada e independente de <strong>simulação matemática meramente informativa</strong> sobre impostos em Portugal. Os valores exibidos são estimativas gerais e <strong>não garantem nenhum resultado fiscal, imposto final ou restituição</strong>, não substituindo a consulta obrigatória a um <strong>Contabilista Certificado (OCC)</strong>. O LíquidoPT não possui qualquer vínculo ou representação oficial junto à Autoridade Tributária e Aduaneira (AT), à Segurança Social ou ao Governo Português (fontes públicas oficiais: <a href="https://diariodarepublica.pt" target="_blank" rel="noopener">diariodarepublica.pt</a>, <a href="https://www.portaldasfinancas.gov.pt" target="_blank" rel="noopener">portaldasfinancas.gov.pt</a> e <a href="https://www.seg-social.pt" target="_blank" rel="noopener">seg-social.pt</a>).
+        </p>
+      </div>
+
+      <section class="card">
+        <h2>1. Política de Privacidade e Proteção de Dados (RGPD / LGPD)</h2>
+        <ul>
+          <li><strong>Zero Coleta de Dados Pessoais:</strong> Todos os salários, faturamentos, despesas e simulações digitados rodam <strong>100% localmente no seu celular</strong>. Nenhum dado financeiro ou pessoal é enviado ou salvo em servidores externos.</li>
+          <li><strong>Sem Cadastro ou Rastreamento:</strong> Não exigimos criação de conta, e-mail, nome ou NIF, nem utilizamos cookies publicitários ou rastreadores.</li>
+          <li><strong>Compras PRO Anônimas:</strong> Os pagamentos são processados exclusivamente pela Apple (App Store) ou Google (Play Store). Utilizamos o <em>RevenueCat</em> apenas para validar o recibo digital da loja através de um ID técnico anônimo, sem acesso aos seus dados pessoais ou bancários.</li>
+          <li><strong>Exclusão Total:</strong> Basta desinstalar o aplicativo para remover imediatamente qualquer preferência local (como idioma ou tema).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Termos de Uso e Alcance do Plano Vitalício</h2>
+        <ul>
+          <li><strong>Limitação de Responsabilidade:</strong> O desenvolvedor não se responsabiliza por decisões financeiras, contratuais, multas ou divergências fiscais decorrentes do uso das estimativas do aplicativo.</li>
+          <li><strong>Passe Anual:</strong> Renovação automática gerenciada e cancelável a qualquer momento pelo usuário nas configurações da conta Apple ou Google Play (até 24h antes do vencimento).</li>
+          <li><strong>Acesso Vitalício / Compra Única:</strong> A modalidade denominada <em>"Acesso Vitalício"</em> refere-se ao desbloqueio sem mensalidades <strong>pelo tempo de vida útil comercial do aplicativo enquanto mantido e publicado pelo desenvolvedor na respectiva loja oficial (App Store ou Google Play)</strong>. O aplicativo é fornecido "no estado em que se encontra" (<em>as-is</em>), não implicando garantia perpétua de operação ou obrigação permanente de atualização para futuras leis e Orçamentos do Estado, respeitados os direitos legais mínimos aplicáveis a produtos digitais.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Contato</h2>
+        <p>Suporte e questões de privacidade: <a href="mailto:suporte.liquidopt@gmail.com"><strong>suporte.liquidopt@gmail.com</strong></a></p>
+      </section>
+    </main>
+
+    <!-- ==================== ENGLISH (UK / INTERNATIONAL) ==================== -->
+    <main id="lang-en" class="lang-section">
+      <h1>Privacy Policy &amp; Terms of Use</h1>
+      <div class="meta">Last updated: December 2026</div>
+
+      <div class="disclaimer-box">
+        <strong>⚠️ TAX SIMULATION DISCLAIMER &amp; NON-GOVERNMENT AFFILIATION</strong>
+        <p style="margin:8px 0 0;">
+          <strong>LíquidoPT (NetPay PT)</strong> is an independent, private mathematical calculator created strictly for <strong>informational and educational estimation purposes</strong>. Results are simplified approximations, do not guarantee any specific tax assessment or refund, and <strong>do not constitute tax, legal, or accounting advice</strong>. Always consult a qualified Portuguese Certified Accountant (<em>Contabilista Certificado — OCC</em>) before making financial or tax decisions. This app is <strong>not affiliated with, endorsed by, or connected to</strong> the Portuguese Tax Authority (<em>Autoridade Tributária e Aduaneira</em>), Social Security (<em>Segurança Social</em>), or any government entity (official public sources: <a href="https://diariodarepublica.pt" target="_blank" rel="noopener">diariodarepublica.pt</a>, <a href="https://www.portaldasfinancas.gov.pt" target="_blank" rel="noopener">portaldasfinancas.gov.pt</a>, and <a href="https://www.seg-social.pt" target="_blank" rel="noopener">seg-social.pt</a>).
+        </p>
+      </div>
+
+      <section class="card">
+        <h2>1. Privacy Policy (GDPR Compliant — Zero Data Collection)</h2>
+        <ul>
+          <li><strong>100% On-Device Processing:</strong> All salary figures, freelance income, expenses, and tax parameters you enter are calculated locally on your device. We do <strong>not</strong> collect, transmit, store, or access any personal or financial inputs on external servers.</li>
+          <li><strong>No Account, No Ads, No Tracking:</strong> No sign-up, name, email, or tax ID (NIF) is required. We use zero advertising SDKs, analytics trackers, or tracking cookies.</li>
+          <li><strong>In-App Purchases:</strong> Payments are processed securely by <strong>Apple (App Store)</strong> or <strong>Google (Google Play)</strong>. We use <em>RevenueCat</em> solely to verify store purchase receipts using a randomly generated anonymous app ID, with zero access to your identity, payment card, or tax simulations.</li>
+          <li><strong>Static Config Updates &amp; Deletion:</strong> The app may fetch a public read-only JSON file with general statutory tax brackets. Uninstalling the app immediately deletes all local app preferences from your device.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Terms of Use, Subscriptions &amp; Lifetime Access</h2>
+        <ul>
+          <li><strong>No Liability:</strong> The software is provided "as-is" without warranties of accuracy or fitness for a particular purpose. The developer shall not be liable for any tax penalties, losses, or decisions arising from the use of these estimates.</li>
+          <li><strong>Annual Pass (Auto-Renewable Subscription):</strong> Billed to your Apple ID or Google Play account and automatically renews unless cancelled in your Store account settings at least 24 hours prior to the end of the current period. Also governed by the standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a> where applicable.</li>
+          <li><strong>Lifetime Access (One-Time Purchase Scope):</strong> The <em>"Lifetime Access"</em> option grants non-recurring PRO access <strong>for the commercial operational lifetime of the Application—meaning for as long as LíquidoPT remains actively published, supported, and available on the respective official App Store or Google Play Store</strong>. It does not refer to the biological lifetime of the user and does not create a perpetual obligation to provide future annual legislative updates or maintain the software indefinitely, subject to mandatory statutory consumer rights for digital content.</li>
+          <li><strong>Refunds:</strong> Managed exclusively by Apple or Google under their respective store refund policies.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Contact</h2>
+        <p>For privacy inquiries or PRO support: <a href="mailto:suporte.liquidopt@gmail.com"><strong>suporte.liquidopt@gmail.com</strong></a></p>
+      </section>
+    </main>
+
+    <!-- ==================== 中文 (简体) ==================== -->
+    <main id="lang-zh" class="lang-section">
+      <h1>隐私政策与使用条款</h1>
+      <div class="meta">最后更新：2026年12月</div>
+
+      <div class="disclaimer-box">
+        <strong>⚠️ 税务模拟免责声明及非政府机构声明</strong>
+        <p style="margin:8px 0 0;">
+          <strong>LíquidoPT（葡萄牙税后计算器）</strong>是一款独立开发的私人数学模拟工具，<strong>仅供信息参考与估算之用</strong>。计算结果不保证任何实际税务核定或退税结果，亦<strong>不构成任何正式税务、法律或会计建议</strong>。在做出任何财务或申报决定前，请务必咨询葡萄牙注册会计师（<em>Contabilista Certificado - OCC</em>）。本应用与葡萄牙税务局（AT）、社会保障局（Segurança Social）或任何政府机构<strong>无任何隶属、合作或官方代表关系</strong>（官方公开法规来源：<a href="https://diariodarepublica.pt" target="_blank" rel="noopener">diariodarepublica.pt</a>、<a href="https://www.portaldasfinancas.gov.pt" target="_blank" rel="noopener">portaldasfinancas.gov.pt</a> 及 <a href="https://www.seg-social.pt" target="_blank" rel="noopener">seg-social.pt</a>）。
+        </p>
+      </div>
+
+      <section class="card">
+        <h2>1. 隐私政策（符合欧盟 GDPR — 零个人数据收集）</h2>
+        <ul>
+          <li><strong>100% 本地离线计算：</strong>您输入的所有薪资、绿单开票额、支出与家庭状态均仅在您的手机本地内存中计算，绝不会上传、收集或存储至任何外部服务器。</li>
+          <li><strong>无需注册、无广告、无追踪：</strong>应用无需注册账号，不收集姓名、邮箱或税号（NIF），不包含任何广告追踪器或分析 Cookie。</li>
+          <li><strong>应用内购买验证：</strong>付款由 <strong>Apple (App Store)</strong> 或 <strong>Google (Google Play)</strong> 官方安全处理。我们仅通过 <em>RevenueCat</em> 使用随机生成的匿名技术 ID 验证商店购买凭证，无法获取您的真实身份或银行卡信息。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. 使用条款与“终身买断版”说明</h2>
+        <ul>
+          <li><strong>责任限制：</strong>应用按“现状（as-is）”提供，开发者不对因依赖模拟结果而产生的任何税务差额、罚款或商业决策承担责任。</li>
+          <li><strong>年度订阅通行证：</strong>通过您的 Apple 或 Google 账户扣款并自动续订，您可随时在当前订阅期结束前至少 24 小时前往商店账户设置取消续订。</li>
+          <li><strong>终身买断版（一次性购买适用范围）：</strong>“终身买断版（Lifetime Access）”指一次性付费解锁 PRO 功能而无需周期性续费，<strong>其有效期指本应用在官方应用商店（App Store 或 Google Play）保持上架与商业运营的存续期间（即应用的商业生命周期）</strong>，而非用户的自然生命期限。该授权不构成开发者永久维护软件或无限期提供未来每年国家预算税法更新的永久义务（适用法律对数字商品规定的最低法定消费者权益除外）。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. 联系方式</h2>
+        <p>隐私咨询或技术支持邮箱：<a href="mailto:suporte.liquidopt@gmail.com"><strong>suporte.liquidopt@gmail.com</strong></a></p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 LíquidoPT. Todos os direitos reservados / All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(code) {
+      document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+
+      const target = document.getElementById('lang-' + code) || document.getElementById('lang-pt-PT');
+      target.classList.add('active');
+      document.documentElement.lang = code;
+
+      const mapIndex = { 'pt-PT': 0, 'pt-BR': 1, 'en': 2, 'zh': 3 };
+      const btns = document.querySelectorAll('.lang-btn');
+      if (btns[mapIndex[code]] !== undefined) {
+        btns[mapIndex[code]].classList.add('active');
+      }
+    }
+
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      if (q && ['pt-PT', 'pt-BR', 'en', 'zh'].includes(q)) {
+        setLang(q);
+        return;
+      }
+      const nav = (navigator.language || '').toLowerCase();
+      if (nav.startsWith('pt-br')) setLang('pt-BR');
+      else if (nav.startsWith('zh')) setLang('zh');
+      else if (nav.startsWith('en')) setLang('en');
+      else setLang('pt-PT');
+    })();
+  </script>
+</body>
+</html>
